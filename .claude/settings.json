@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mcp-video-gen": {
+      "command": "uv",
+      "args": ["--directory", "/home/user/mcp-video-gen", "run", "video-gen"],
+      "env": {
+        "COGVIDEO_API_KEY": "089d78bb046f4a01afe722d8c645d340.nqujRShzYB3Go825"
+      }
+    }
+  }
+}
